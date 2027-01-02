@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "27.1.1"
+  version: "27.1.2"
   openjdk_min: "11"
   # some weird memory stack overflow issues on 11 which
   # see https://github.com/validator/validator/issues/2073
@@ -15,7 +15,7 @@ package:
 source:
   # building from source is... untenable due to sh/py/ant/java/git sandwich
   - url: https://registry.npmjs.org/vnu-jar/-/vnu-jar-${{ version }}.tgz
-    sha256: d510d806455e767bcb674dffec1105eb3064721fb6e412f2e4950d44cdd77f75
+    sha256: 8e6cd53ba4d17606ac0c64693dd4246214d0accb693c5981310c2e47167e5d35
   # this is _not_ distributed on npm
   - url: https://raw.githubusercontent.com/validator/validator/${{ version }}/CREDITS
     sha256: 9ca93b4a781fb287a454f46cb4f345b132dac7236e4fc8acfe878ad950ef2b6a
